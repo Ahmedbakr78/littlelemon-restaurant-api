@@ -1,0 +1,27 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Lemon</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/about/">About</a>
+      <a href="/menu/">Menu</a>
+      <a href="/api/menu/">Menu API</a>
+      <a href="/api/bookings/">Bookings API</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Our Menu</h1>
+    <h2>Chicago</h2>
+    <p>Mediterranean restaurant, family owned, serving fresh food since 1993.</p>
+  </main>
+  <footer><p>&copy; Little Lemon</p></footer>
+</body>
+</html>
